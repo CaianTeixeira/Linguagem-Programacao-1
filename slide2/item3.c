@@ -3,7 +3,7 @@
 void verificar_negocio(float dolar) {
 	float real = dolar * 3.17;
 	
-	if (real < 1000) {
+	if (real <= 1000) {
 		printf("BOM NEGÓCIO");
 		return;
 	}
