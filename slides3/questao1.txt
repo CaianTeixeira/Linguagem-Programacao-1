@@ -1,0 +1,9 @@
+O que é um tipo de dados?
+
+	R: Um tipo é a classificação que define quais valores um dado (uma variável) pode assumir e suas respectivas operações permitidas, além de poder determinar quanto de memória será necessária para seu armazenamento.
+	
+Para que servem os tipos?
+	
+	R: Os tipos servem para definir as operações permitidas sobre os dados, auxiliar no gerenciamento da alocação de memória, facilitar a leitura e a revisão do código e evitar operações incompatíveis entre dados, como elevar um nome ao quadrado.
+	
+	

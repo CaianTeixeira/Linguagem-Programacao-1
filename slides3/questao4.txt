@@ -1,0 +1,13 @@
+Qual é a diferença entre tipagem estática e dinâmica?
+
+	R: Na tipagem estática, o compilador precisa saber durante a compilação o tipo de cada variável. O tipo pode ser definido pelo programador ou automaticamente identificado durante a compilação (ex. tipo "auto" em c++). Uma variável não pode mudar de tipo ao longo da execução.
+	 Já na tipagem dinâmica, os tipos são verificados durante a execução do programa, não é preciso declará-los.
+	 
+	 Dê exemplos de linguagens que usem tipagem estática e exemplos de linguagens que usem tipagem dinâmica.
+
+	R: Estático: c, c++, java
+	   Dinâmico: Python, javascript
+
+Por quê uma linguagem com tipagem estática é tipicamente mais rápida do que uma com tipagem dinâmica? Justifique usando um exemplo.
+
+	R: Porque o compilador consegue fazer otimizações durante a compilação, uma vez que os tipos  já são conhecidos antes da execução do programa. Por exemplo, ao somar duas varíaveis do tipo int em C, o compilador já reconhece os tipos e sabe que deve realizar uma soma de inteiros, já em uma linguagem de tipagem dinâmica, pode ser necessário verificar os tipos dos operandos durante a execução do programa, exigindo mais do computador e tornando o código mais lento.
